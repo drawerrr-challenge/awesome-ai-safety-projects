@@ -173,6 +173,7 @@ _Stop an AI agent before a high-stakes action — a payment, a delete, or a sent
 - [**MonoLight**](https://github.com/honestDS/MonoLight) - A self-hosted assistant that has a separate audit model review risky tool calls before they run.
 - [**Oversight Has a Capacity: Calibrating Agent Guards to a Subjective, Fatiguing Human**](https://arxiv.org/abs/2606.08919) 📄 - A paper on tuning approval gates for human reviewers who are subjective and get tired; 57 tests passing in the linked repo.
 - [**SentinelAI-hackathon-submission**](https://github.com/ramakotiabhi/SentinelAI-hackathon-submission) - A multi-agent platform with prompt inspection, a drift profiler and an audit trail, built for an earlier hackathon.
+- [**tulipfarm**](https://github.com/TulipFarm/tulipfarm) - A self-hosted business workspace where AI agents propose changes to records and workflows, and server-side checks hold chosen actions until a person approves them.
 
 ## Command guards
 

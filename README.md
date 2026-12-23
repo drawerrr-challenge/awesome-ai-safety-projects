@@ -182,6 +182,7 @@ _Stop an AI agent from running a destructive command, a deploy, or a database ch
 
 - [**agentos-control**](https://github.com/jean-treves/agentos-control) - A Mac menu-bar app to review pending approvals, diffs and control actions for coding agents.
 - [**ai-agent-on-call**](https://github.com/hanygheit/ai-agent-on-call) - A starter set of hooks for Claude Code, with a kill switch, a change freeze, an action budget and offline guardrail tests.
+- [**Beacon Firewall**](https://github.com/Beaconfirewall/beacon) - An offline firewall for AI coding agents and MCP tools that checks each command or tool call before it runs and blocks .env leaks, rm -rf and prompt-injection-driven actions.
 - [**destructive_command_guard**](https://github.com/Dicklesworthstone/destructive_command_guard) - A hook that blocks destructive shell commands in coding agents such as Claude Code, Codex and Gemini CLI. 🏆 1st in Command guards; Overall finalist
 - [**Graphlink**](https://github.com/dovvnloading/Graphlink) - A local desktop workspace for branching AI conversations, where the agent asks before running shell commands.
 - [**jev-decision-gate**](https://github.com/iDiagoValeta/jev-decision-gate) - A permission gate for the OpenCode coding agent that blocks hard-to-undo actions and only interrupts a person when needed; 99 Python tests passing. 🏆 Finalist in Command guards

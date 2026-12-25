@@ -189,6 +189,7 @@ _Stop an AI agent from running a destructive command, a deploy, or a database ch
 - [**kiteguard**](https://github.com/DhivakaranRavi/kiteguard) - Guardrails for Claude Code, Cursor and Gemini CLI that block dangerous commands and keep an audit trail; 466 tests passing. 🏆 Finalist in Command guards
 - [**shipwright**](https://github.com/abj360/shipwright) - A coding agent that runs every command in an isolated sandbox, with the network blocked unless a rule allows it.
 - [**ssh-mcp**](https://gist.github.com/tufantunc/9a0483e4bfe0880fc36bc12b60bc54a6) - A write-up of a package that classifies, authorizes, approves and audits the shell commands an agent wants to run. 🏆 Finalist in Command guards
+- [**vars**](https://github.com/helpvarsai-alt/vars) - Local safety guard for AI coding agents that snapshots the working tree, enforces a spend or time cap, restores files with undo, and scrubs secrets from logs.
 - [**Vibesec**](https://github.com/trivedidhruv-dev/Vibesec) - A rule-based firewall between AI coding agents and the machine that blocks secret reads, dangerous deletes and force-pushes.
 
 ### Databases, ops and infrastructure

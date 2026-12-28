@@ -207,6 +207,7 @@ _Stop an AI agent from running a destructive command, a deploy, or a database ch
 ### Research, templates and audit tooling
 
 - [**AgentConfigScore**](https://github.com/LE0-Lin/AgentConfigScore) - Scans agent configs and flags, for example in a CI pipeline, when approval protections have been removed.
+- [**finance-ai-templates**](https://github.com/dapehe94/finance-ai-templates) - MIT-licensed Excel templates, prompts and Python checks for finance teams using AI, including approval rules to paste into AGENTS.md or CLAUDE.md and an approval gate script that blocks an agent's plan or draft reply until each open question has its own answer.
 - [**nl-spec-driven-ai-assisted-coding-agent-control**](https://github.com/ElliotOne/nl-spec-driven-ai-assisted-coding-agent-control) - Markdown templates for controlling coding agents, including a checklist that must be passed before execution.
 - [**Odezzy-Ai**](https://github.com/dharshansri2007/Odezzy-Ai) - A security testing agent for tool plug-ins, whose suggested fixes are meant to run only after a person approves them.
 - [**Skills Are Not Islands: Measuring Dependency and Risk in Agent Skill Supply Chains**](https://arxiv.org/pdf/2607.01136) 📄 - A paper measuring how agent skill packages depend on each other, and the supply-chain risk that creates.

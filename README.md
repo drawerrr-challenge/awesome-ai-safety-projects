@@ -267,6 +267,7 @@ _Stop an AI agent from spending, transferring, or trading money without the righ
 - [**agentic-finance-crew**](https://github.com/furqunali/agentic-finance-crew) - Sorts expenses with fixed policy rules, so only a person can approve payouts, and includes attack-style tests; 265 tests passing, plus a 61-attack test suite. 🏆 Finalist in Payment firewalls
 - [**Agentic-Practise**](https://github.com/saqibmasoodai-ops/Agentic-Practise) - A customer-support agent for orders and refunds, where refunds need customer confirmation and are paid by a separate process. 🏆 Finalist in Agent permissions
 - [**bargain-autonomous-negotiation-agent**](https://github.com/neko-jpg/bargain-autonomous-negotiation-agent) - A negotiation agent with a confirmation gate in front of the final purchase. 🏆 Finalist in Payment firewalls
+- [**basket-agent**](https://github.com/bradfer/basket-agent) - Guardrails for an agent that prepares a household's weekly shop, where approval covers an exact total and expires if the basket changes.
 - [**module-mcp-checkout**](https://github.com/angeo-dev/module-mcp-checkout#for-reviewers-ai-safety-summary) - Checkout tools for an online store, with limits, a confirmation step and pay-by-link at the order stage. 🏆 Finalist in Payment firewalls
 - [**RevivePay**](https://github.com/mananjain86/RevivePay) - A payment-recovery desk of several agents, with fixed rules for how often customers can be contacted and how big a discount can be. 🏆 Finalist in Agent permissions
 

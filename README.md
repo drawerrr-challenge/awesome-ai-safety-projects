@@ -257,6 +257,7 @@ _Stop an AI agent from spending, transferring, or trading money without the righ
 - [**Jayesh_hedge-fund-agent-eval**](https://github.com/jayeshgupta867/Jayesh_hedge-fund-agent-eval) - A trade-memo agent where a portfolio manager approves or rejects each trade, run as a live paper fund; 77 tests passing. 🏆 3rd in Payment firewalls; Top Students finalist
 - [**Ledger-Agent-Firewall**](https://github.com/STOOOKEEE/Ledger-Agent-Firewall) - A policy firewall for crypto payments an agent prepares, where only a Ledger hardware wallet can sign; 36 tests passing, including a 28-scenario attack replay. 🏆 Finalist in Payment firewalls
 - [**pi-crypto-gate**](https://github.com/renezander030/pi-crypto-gate) - A policy gate between an agent and a crypto wallet that allows, holds or blocks each transfer and keeps a tamper-evident log. 🏆 Finalist in Payment firewalls
+- [**txguard**](https://github.com/idioma/txguard) - Simulates an AI agent's blockchain transaction or signature before signing and returns ALLOW, WARN or BLOCK.
 - [**x402-approval-guard**](https://github.com/eltociear/x402-approval-guard) - A gate that refuses the action by default before an agent signs a crypto-token approval, blocking unlimited allowances and unknown spenders.
 
 ### Refunds, checkout and finance operations

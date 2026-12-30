@@ -180,6 +180,7 @@ _Stop an AI agent from running a destructive command, a deploy, or a database ch
 
 ### Shell and coding-agent guards
 
+- [**agent-shield-lite**](https://github.com/qkrgusdn1/agent-shield-lite) - A fail-closed guard for Python AI agent tool calls that blocks dangerous shell commands and sensitive file reads, masks outbound secrets and personal data, and records each decision in a hash-chained audit ledger; 137 tests passing.
 - [**agentos-control**](https://github.com/jean-treves/agentos-control) - A Mac menu-bar app to review pending approvals, diffs and control actions for coding agents.
 - [**ai-agent-on-call**](https://github.com/hanygheit/ai-agent-on-call) - A starter set of hooks for Claude Code, with a kill switch, a change freeze, an action budget and offline guardrail tests.
 - [**destructive_command_guard**](https://github.com/Dicklesworthstone/destructive_command_guard) - A hook that blocks destructive shell commands in coding agents such as Claude Code, Codex and Gemini CLI. 🏆 1st in Command guards; Overall finalist

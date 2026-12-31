@@ -207,6 +207,7 @@ _Stop an AI agent from running a destructive command, a deploy, or a database ch
 
 ### Research, templates and audit tooling
 
+- [**agentest**](https://github.com/srpadmanabhuni/agentest) - Pytest plugin that checks recorded AI agent traces and tool calls offline.
 - [**AgentConfigScore**](https://github.com/LE0-Lin/AgentConfigScore) - Scans agent configs and flags, for example in a CI pipeline, when approval protections have been removed.
 - [**nl-spec-driven-ai-assisted-coding-agent-control**](https://github.com/ElliotOne/nl-spec-driven-ai-assisted-coding-agent-control) - Markdown templates for controlling coding agents, including a checklist that must be passed before execution.
 - [**Odezzy-Ai**](https://github.com/dharshansri2007/Odezzy-Ai) - A security testing agent for tool plug-ins, whose suggested fixes are meant to run only after a person approves them.

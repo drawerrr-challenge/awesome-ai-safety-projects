@@ -285,6 +285,7 @@ _Stop a robot, drone, or other machine before an AI-driven action can cause phys
 _Find security holes in code, agent tool plug-ins, configs, prompts, or tools — including scanners that use AI and scanners that target AI systems._
 
 - [**argo**](https://github.com/gigioneggiando/argo) - A vulnerability scanner for codebases that uses a language model to find security holes; 1,111 tests passing.
+- [**bloodwall**](https://github.com/yanstd888/bloodwall) - Agent security firewall written in Blood with secret redaction, MCP scanning with hash-pins, and a credential guard for coding agents.
 
 ## How to contribute
 
